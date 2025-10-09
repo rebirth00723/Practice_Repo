@@ -1,0 +1,92 @@
+[
+    {
+        "title": "string",
+        "english_title": "string",
+        "isbn": "string",
+        "author": "string",
+        "year": 8790,
+        "price": 71.09206733883155,
+        "id_": 1
+    },
+    {
+        "title": "\u6668\u5149\u5bc6\u8a9e",
+        "english_title": "Azure Corridor",
+        "isbn": "9780133890839",
+        "author": "Owen Wong",
+        "year": 2024,
+        "price": 14.99,
+        "id_": 2
+    },
+    {
+        "title": "\u5fae\u5875\u6cd5\u5247",
+        "english_title": "Faint Coordinate",
+        "isbn": "9786379402652",
+        "author": "Sofia Novak",
+        "year": 2003,
+        "price": 41.49,
+        "id_": 3
+    },
+    {
+        "title": "\u5b64\u5cb8\u5e74\u9451",
+        "english_title": "Secret Traveller",
+        "isbn": "9785116155943",
+        "author": "Ada Kovacs",
+        "year": 2019,
+        "price": 10.83,
+        "id_": 4
+    },
+    {
+        "title": "\u9577\u98a8\u5149\u5e74",
+        "english_title": "Silent Overture",
+        "isbn": "9788161849591",
+        "author": "Wei Dubois",
+        "year": 1994,
+        "price": 35.39,
+        "id_": 5
+    },
+    {
+        "title": "\u6d41\u706b\u5bd3\u8a00",
+        "english_title": "Azure Fables",
+        "isbn": "9780341316473",
+        "author": "Felix Williams",
+        "year": 2013,
+        "price": 26.37,
+        "id_": 6
+    },
+    {
+        "title": "\u84bc\u7a79\u6f6e\u6c50",
+        "english_title": "Faint Notes",
+        "isbn": "9782553419287",
+        "author": "Mina Okafor",
+        "year": 2000,
+        "price": 10.06,
+        "id_": 7
+    },
+    {
+        "title": "\u96f2\u6d77\u65c5\u4eba",
+        "english_title": "Secret Almanac",
+        "isbn": "9787648350308",
+        "author": "Ada Hernandez",
+        "year": 2015,
+        "price": 33.88,
+        "id_": 8
+    },
+    {
+        "title": "\u5f71\u5b50\u5730\u5716",
+        "english_title": "Silent Blueprint",
+        "isbn": "9784139537675",
+        "author": "Jonah Yamada",
+        "year": 1998,
+        "price": 8.98,
+        "id_": 9
+    },
+    {
+        "title": "\u661f\u6f6e\u8ff4\u5eca",
+        "english_title": "Azure Whispers",
+        "isbn": "9783884969656",
+        "author": "Noah Novak",
+        "year": 2022,
+        "price": 29.97,
+        "id_": 10
+    }
+]
