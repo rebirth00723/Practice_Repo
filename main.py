@@ -15,7 +15,7 @@ def read_root() -> dict:
 def read_info() -> dict:
     return {"Hey": "amo api"}
 
-@app.get("/api/FastAPI JSON CRUD Practice")
+@app.get("/api/books")
 def get_books(year: int = None, id_: int|None = None )-> list:
     result = books
     if year:
@@ -24,7 +24,7 @@ def get_books(year: int = None, id_: int|None = None )-> list:
         result = [book for book in result if book.id_ == id_]
     return result
 
-@app.get("/api/FastAPI JSON CRUD Practice/{id_}")
+@app.get("/api/books/{id_}")
 def get_books(id_: int )-> BookOutput:
     result =  [book for book in books if book.id_ == id_]
     if result:
@@ -32,14 +32,14 @@ def get_books(id_: int )-> BookOutput:
     raise HTTPException(status_code=404, detail=f"Book not found{id_}")
 
 
-@app.post("/api/FastAPI JSON CRUD Practice")
+@app.post("/api/books")
 def add_book(book: BookInput):
     inputBook = BookOutput( id_= len(books)+1,
                             **book.model_dump())
     books.append(inputBook)
     save_book(books)
 
-@app.delete("/api/FastAPI JSON CRUD Practice/{id_}")
+@app.delete("/api/books/{id_}")
 def del_book(id_: int):
     book = [book for book in books if book.id_ == id_]
     if book:
@@ -48,7 +48,7 @@ def del_book(id_: int):
         raise HTTPException(status_code=200, detail=f"Book have been delete{id_}")
     raise HTTPException(status_code=404, detail=f"Book not found{id_}")
 
-@app.put("/api/FastAPI JSON CRUD Practice/{id_}")
+@app.put("/api/books/{id_}")
 def update_book(id_:int, new_book: BookInput) -> BookOutput:
     matches = [book for book in books if book.id_ == id_]
     if matches:
